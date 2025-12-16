@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+cache.json
+favorites.json
+.env
+ngrok-v3-stable-linux-amd64.tgz
